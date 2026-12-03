@@ -234,7 +234,9 @@ def getOncorefinerParamsList(case_id, ch_oncoanalyser_output, sample_id_normal, 
         def cobalt_ratio_pcf_normal = sample_id_normal ? oncoanalyser_output_dir.resolve("${case_id}/cobalt/${sample_id_tumor}.cobalt.ratio.pcf") : ''
         def cobalt_ratio_pcf_tumor  = oncoanalyser_output_dir.resolve("${case_id}/cobalt/${sample_id_tumor}.cobalt.ratio.pcf")
         def snv_vcf_path    = oncoanalyser_output_dir.resolve("${case_id}/purple/${sample_id_tumor}.purple.somatic.vcf.gz")
+        def snv_vcf_tbi_path = oncoanalyser_output_dir.resolve("${case_id}/purple/${sample_id_tumor}.purple.somatic.vcf.gz.tbi")
         def sv_vcf_path     = oncoanalyser_output_dir.resolve("${case_id}/purple/${sample_id_tumor}.purple.sv.vcf.gz")
+        def sv_vcf_tbi_path = oncoanalyser_output_dir.resolve("${case_id}/purple/${sample_id_tumor}.purple.sv.vcf.gz.tbi")
         def linx_fusion_tsv_path = oncoanalyser_output_dir.resolve("${case_id}/linx/somatic_annotations/${sample_id_tumor}.linx.fusion.tsv")
         def linx_breakends_tsv_path = oncoanalyser_output_dir.resolve("${case_id}/linx/somatic_annotations/${sample_id_tumor}.linx.breakend.tsv")
         def linx_sv_tsv_path = oncoanalyser_output_dir.resolve("${case_id}/linx/somatic_annotations/${sample_id_tumor}.linx.svs.tsv")
@@ -255,7 +257,9 @@ def getOncorefinerParamsList(case_id, ch_oncoanalyser_output, sample_id_normal, 
             "cobalt_ratio_pcf_normal: $cobalt_ratio_pcf_normal",
             "cobalt_ratio_pcf_tumor: $cobalt_ratio_pcf_tumor",
             "snv_vcf: $snv_vcf_path",
+            "snv_vcf_tbi: $snv_vcf_tbi_path",
             "sv_vcf: $sv_vcf_path",
+            "sv_vcf_tbi: $sv_vcf_tbi_path",
             "linx_fusion_tsv: $linx_fusion_tsv_path",
             "linx_breakends_tsv: $linx_breakends_tsv_path",
             "linx_sv_tsv: $linx_sv_tsv_path"

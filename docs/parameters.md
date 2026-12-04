@@ -25,7 +25,7 @@ Input files and nextflow options for running nf-core/oncoanlyser.
 | `oncoanalyser_genome` | Name of genome reference. Used for creating the params file for oncoanalyser. | `string` | GRCh38_hmf | True |  |
 | `oncoanalyser_mode` | Workflow run mode. Used for creating the params file for oncoanalyser. | `string` |  | True |  |
 | `oncoanalyser_nextflow_opts` | Nextflow options for running nf-core/oncoanlyser. | `string` |  | True |  |
-| `oncoanalyser_samplesheet` | Path to csv samplesheet file for nf-core/oncoanalyser. <details><summary>Help</summary><small>For information on how to format the samplesheet, refer to the documentation for nf-core/oncoanalyser.</small></details>| `string` |  |  |  |
+| `oncoanalyser_samplesheet` | Path to csv samplesheet file for nf-core/oncoanalyser.| `string` |  | True |  |
 
 ## Oncorefiner
 

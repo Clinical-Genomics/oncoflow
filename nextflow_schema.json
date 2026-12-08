@@ -24,10 +24,6 @@
                     "type": "string",
                     "description": "Sample id of the normal sample."
                 },
-                "subject_id": {
-                    "type": "string",
-                    "description": "Subject ID of the patient."
-                },
                 "sex": {
                     "type": "string",
                     "enum": ["female", "male", "unknown"],

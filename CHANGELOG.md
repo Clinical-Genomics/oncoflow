@@ -55,3 +55,5 @@ Initial release of Clinical-Genomics/oncoflow, created with the [nf-core](https:
 ### `Dependencies`
 
 ### `Deprecated`
+
+- [#34](https://github.com/Clinical-Genomics/oncoflow/pull/34/) Removed `subject_id` parameter.

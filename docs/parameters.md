@@ -11,7 +11,7 @@ Pipeline cascade of nf-core/oncoanalyser + Clinical-Genomics/oncorefiner, writte
 | `case_id` | Case ID. | `string` |  | True |  |
 | `sample_id_tumor` | Sample id of the tumor sample. | `string` |  | True |  |
 | `sample_id_normal` | Sample id of the normal sample. | `string` |  | True |  |
-| `subject_id` | Subject ID of the patient. | `string` |  |  |  |
+| `subject_id` | Subject ID of the patient. | `string` |  | True |  |
 | `sex` | Sex of the patient. (accepted: `female`\|`male`\|`unknown`) | `string` |  | True |  |
 
 ## Oncoanalyser

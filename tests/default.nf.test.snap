@@ -611,16 +611,18 @@
                 "cobalt_ratio_pcf_normal: <oncoanalyser_work_directory>/subject_a/cobalt/subject_a.tumor.cobalt.ratio.pcf",
                 "cobalt_ratio_pcf_tumor: <oncoanalyser_work_directory>/subject_a/cobalt/subject_a.tumor.cobalt.ratio.pcf",
                 "snv_vcf: <oncoanalyser_work_directory>/subject_a/purple/subject_a.tumor.purple.somatic.vcf.gz",
+                "snv_vcf_tbi: <oncoanalyser_work_directory>/subject_a/purple/subject_a.tumor.purple.somatic.vcf.gz.tbi",
                 "sv_vcf: <oncoanalyser_work_directory>/subject_a/purple/subject_a.tumor.purple.sv.vcf.gz",
+                "sv_vcf_tbi: <oncoanalyser_work_directory>/subject_a/purple/subject_a.tumor.purple.sv.vcf.gz.tbi",
                 "linx_fusion_tsv: <oncoanalyser_work_directory>/subject_a/linx/somatic_annotations/subject_a.tumor.linx.fusion.tsv",
                 "linx_breakends_tsv: <oncoanalyser_work_directory>/subject_a/linx/somatic_annotations/subject_a.tumor.linx.breakend.tsv",
                 "linx_sv_tsv: <oncoanalyser_work_directory>/subject_a/linx/somatic_annotations/subject_a.tumor.linx.svs.tsv"
             ]
         ],
-        "timestamp": "2026-10-23T16:40:06.906349",
+        "timestamp": "2026-12-03T14:45:20.435599",
         "meta": {
             "nf-test": "0.9.5",
-            "nextflow": "26.04.6"
+            "nextflow": "26.10.7"
         }
     }
 }

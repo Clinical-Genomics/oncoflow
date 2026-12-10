@@ -30,7 +30,7 @@
                     "description": "Sex of the patient."
                 }
             },
-            "required": ["case_id", "sample_id_tumor", "sample_id_normal", "sex"]
+            "required": ["case_id", "sample_id_tumor", "sex"]
         },
         "oncoanalyser": {
             "title": "Oncoanalyser",

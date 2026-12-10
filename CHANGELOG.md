@@ -46,7 +46,7 @@ Initial release of Clinical-Genomics/oncoflow, created with the [nf-core](https:
 - [#25](https://github.com/Clinical-Genomics/oncoflow/pull/25) Updated `NEXTFLOW_RUN` local module to ensure compatibility with running with Nextflow Tower with the current Hasta nextflow config.
 - [#28](https://github.com/Clinical-Genomics/oncoflow/pull/28) Updated file paths for Oncoanalyser collection to use `case_id` and `sample_id_tumor/normal`. Also updated meta information to match the test data from Oncoanalyser.
 - [#29][https://github.com/Clinical-Genomics/oncoflow/pull/29] Updated test config to use `oncoanalyser` version 3.0.0 - patched revision `3.0.0-with-linx-cobalt-amber-stub-fix `.
-- [#31](https://github.com/Clinical-Genomics/oncoflow/pull/31) Updated documentation.
+- [#31](https://github.com/Clinical-Genomics/oncoflow/pull/31) [#36](https://github.com/Clinical-Genomics/oncoflow/pull/36) Updated documentation.
 - [#32](https://github.com/Clinical-Genomics/oncoflow/pull/32) Added paths for both `snv_vcf_tbi` and `sv_vcf_tbi` parameters in the `main.nf` under `local/utils_nfcore_oncoflow_pipeline` and updated oncorefiner version to the latest -revision `50abde80b774434fb28e40ce1382a9339add909b`.
 - [#33](https://github.com/Clinical-Genomics/oncoflow/pull/33) Set `subject_id` as an optional parameter.
 

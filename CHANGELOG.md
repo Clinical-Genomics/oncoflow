@@ -49,6 +49,7 @@ Initial release of Clinical-Genomics/oncoflow, created with the [nf-core](https:
 - [#31](https://github.com/Clinical-Genomics/oncoflow/pull/31) [#36](https://github.com/Clinical-Genomics/oncoflow/pull/36) Updated documentation.
 - [#32](https://github.com/Clinical-Genomics/oncoflow/pull/32) Added paths for both `snv_vcf_tbi` and `sv_vcf_tbi` parameters in the `main.nf` under `local/utils_nfcore_oncoflow_pipeline` and updated oncorefiner version to the latest -revision `50abde80b774434fb28e40ce1382a9339add909b`.
 - [#33](https://github.com/Clinical-Genomics/oncoflow/pull/33) Set `subject_id` as an optional parameter.
+- [#35](https://github.com/Clinical-Genomics/oncoflow/pull/35) Set `sample_id_normal` as an optional parameter.
 
 ### `Fixed`
 
